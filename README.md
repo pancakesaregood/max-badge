@@ -1,64 +1,68 @@
-<!-- BADGE WALL (replace OWNER/REPO) -->
+# max-badge
 
-<!-- Core GitHub -->
-![GitHub Repo stars](https://img.shields.io/github/stars/OWNER/REPO?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/OWNER/REPO?style=for-the-badge)
-![GitHub watchers](https://img.shields.io/github/watchers/OWNER/REPO?style=for-the-badge)
-![GitHub issues](https://img.shields.io/github/issues/OWNER/REPO?style=for-the-badge)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/OWNER/REPO?style=for-the-badge)
-![GitHub last commit](https://img.shields.io/github/last-commit/OWNER/REPO?style=for-the-badge)
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/OWNER/REPO?style=for-the-badge)
-![GitHub contributors](https://img.shields.io/github/contributors/OWNER/REPO?style=for-the-badge)
-![GitHub repo size](https://img.shields.io/github/repo-size/OWNER/REPO?style=for-the-badge)
-![GitHub language count](https://img.shields.io/github/languages/count/OWNER/REPO?style=for-the-badge)
-![GitHub top language](https://img.shields.io/github/languages/top/OWNER/REPO?style=for-the-badge)
-![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/OWNER/REPO?style=for-the-badge)
+## Project / Meta
 
-<!-- Releases / Tags -->
-![GitHub release](https://img.shields.io/github/v/release/OWNER/REPO?style=for-the-badge)
-![GitHub release date](https://img.shields.io/github/release-date/OWNER/REPO?style=for-the-badge)
-![GitHub tag](https://img.shields.io/github/v/tag/OWNER/REPO?style=for-the-badge)
+[![Stars](https://img.shields.io/github/stars/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge/stargazers)
+[![Forks](https://img.shields.io/github/forks/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge/network/members)
+[![Watchers](https://img.shields.io/github/watchers/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge/watchers)
+[![Issues](https://img.shields.io/github/issues/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge/issues)
+[![Pull Requests](https://img.shields.io/github/issues-pr/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge/pulls)
+[![Last Commit](https://img.shields.io/github/last-commit/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge/commits/main)
+[![Commit Activity](https://img.shields.io/github/commit-activity/m/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge/graphs/commit-activity)
+[![Contributors](https://img.shields.io/github/contributors/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge/graphs/contributors)
+[![Repo Size](https://img.shields.io/github/repo-size/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge)
+[![Language Count](https://img.shields.io/github/languages/count/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge)
+[![Top Language](https://img.shields.io/github/languages/top/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge)
+[![Release](https://img.shields.io/github/v/release/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge/releases)
+[![Tag](https://img.shields.io/github/v/tag/pancakesaregood/max-badge?style=for-the-badge)](https://github.com/pancakesaregood/max-badge/tags)
 
-<!-- License -->
-![License](https://img.shields.io/github/license/OWNER/REPO?style=for-the-badge)
+## Build / Quality / Security
 
-<!-- Activity / Health -->
-![GitHub Discussions](https://img.shields.io/github/discussions/OWNER/REPO?style=for-the-badge)
-![GitHub milestones](https://img.shields.io/github/milestones/open/OWNER/REPO?style=for-the-badge)
-![GitHub closed issues](https://img.shields.io/github/issues-closed/OWNER/REPO?style=for-the-badge)
-![GitHub closed PRs](https://img.shields.io/github/issues-pr-closed/OWNER/REPO?style=for-the-badge)
+[![CI](https://img.shields.io/github/actions/workflow/status/pancakesaregood/max-badge/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/pancakesaregood/max-badge/actions/workflows/ci.yml)
+[![Lint](https://img.shields.io/github/actions/workflow/status/pancakesaregood/max-badge/lint.yml?branch=main&style=for-the-badge&label=Lint)](https://github.com/pancakesaregood/max-badge/actions/workflows/lint.yml)
+[![CodeQL](https://img.shields.io/github/actions/workflow/status/pancakesaregood/max-badge/codeql.yml?branch=main&style=for-the-badge&label=CodeQL)](https://github.com/pancakesaregood/max-badge/actions/workflows/codeql.yml)
+[![Dependabot Enabled](https://img.shields.io/badge/dependabot-enabled-2ea44f?style=for-the-badge&logo=dependabot)](.github/dependabot.yml)
 
-<!-- Branch / Workflow (update workflow file names) -->
-![CI](https://img.shields.io/github/actions/workflow/status/OWNER/REPO/ci.yml?branch=main&style=for-the-badge)
-![Lint](https://img.shields.io/github/actions/workflow/status/OWNER/REPO/lint.yml?branch=main&style=for-the-badge)
-![Security](https://img.shields.io/github/actions/workflow/status/OWNER/REPO/codeql.yml?branch=main&style=for-the-badge)
+## Community / License
 
-<!-- Dependabot -->
-![Dependabot](https://img.shields.io/badge/dependabot-enabled-025e8c?style=for-the-badge&logo=dependabot)
+[![License](https://img.shields.io/github/license/pancakesaregood/max-badge?style=for-the-badge)](LICENSE)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-2ea44f?style=for-the-badge)](CONTRIBUTING.md)
+[![Code of Conduct](https://img.shields.io/badge/code_of_conduct-present-2ea44f?style=for-the-badge)](CODE_OF_CONDUCT.md)
+[![Security Policy](https://img.shields.io/badge/security-policy-present-2ea44f?style=for-the-badge)](SECURITY.md)
 
-<!-- Code scanning (will show once enabled) -->
-![CodeQL](https://img.shields.io/badge/codeql-enabled-0b7?style=for-the-badge&logo=github)
-![Secret Scanning](https://img.shields.io/badge/secret_scanning-enabled-0b7?style=for-the-badge&logo=github)
-![Push Protection](https://img.shields.io/badge/push_protection-enabled-0b7?style=for-the-badge&logo=github)
+## Overview
 
-<!-- Coverage (needs a provider; example placeholders) -->
-![Coverage](https://img.shields.io/badge/coverage-configure_me-yellow?style=for-the-badge)
-![CodeCov](https://img.shields.io/badge/codecov-optional-f01?style=for-the-badge&logo=codecov)
+This repository is a lightweight, GitHub-native project health baseline. It focuses on real, defensible repository signals: automation, linting, security scanning, dependency maintenance, and contributor policy files.
 
-<!-- Quality / Style -->
-![Code style](https://img.shields.io/badge/code_style-prettier-ff69b4?style=for-the-badge&logo=prettier)
-![Formatter](https://img.shields.io/badge/formatter-black-000000?style=for-the-badge&logo=python)
-![Linter](https://img.shields.io/badge/linter-eslint-4B32C3?style=for-the-badge&logo=eslint)
+## Status
 
-<!-- Docs -->
-![Docs](https://img.shields.io/badge/docs-online-blue?style=for-the-badge&logo=readthedocs)
+- CI, lint, and CodeQL workflows run from `.github/workflows/`.
+- Dependabot is configured for GitHub Actions updates.
+- Release and tag badges are wired to the repository and will turn active once releases/tags exist.
+- Versioning follows Semantic Versioning and changes are tracked in `CHANGELOG.md`.
+- Coverage badges are intentionally omitted until a real test suite and reporting pipeline exist.
 
-<!-- Community -->
-![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen?style=for-the-badge)
-![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge)
-![Code of Conduct](https://img.shields.io/badge/code_of_conduct-yes-0b7?style=for-the-badge)
+## Development
 
-<!-- “Fun” / Meta -->
-![Made with Love](https://img.shields.io/badge/made_with-love-red?style=for-the-badge)
-![Maintained](https://img.shields.io/badge/maintained-yes-0b7?style=for-the-badge)
-![Open Source](https://img.shields.io/badge/open_source-yes-0b7?style=for-the-badge)
+1. Clone the repository.
+2. Create a feature branch from `main`.
+3. Make focused changes and update docs or policies as needed.
+4. Open a pull request and let CI, lint, and CodeQL validate the change.
+
+Optional local markdown lint:
+
+```bash
+npx markdownlint-cli2 "**/*.md"
+```
+
+## Security
+
+See [SECURITY.md](SECURITY.md) for vulnerability reporting and support scope.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution workflow and pull request expectations.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).

@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  repository-checks:
+    name: Repository Checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verify required project files exist
+        shell: bash
+        run: |
+          set -euo pipefail
+          required_files=(
+            README.md
+            LICENSE
+            CHANGELOG.md
+            SECURITY.md
+            CONTRIBUTING.md
+            CODE_OF_CONDUCT.md
+            .github/dependabot.yml
+            .github/workflows/ci.yml
+            .github/workflows/lint.yml
+            .github/workflows/codeql.yml
+          )
+
+          for file in "${required_files[@]}"; do
+            if [[ ! -s "$file" ]]; then
+              echo "Missing or empty required file: $file"
+              exit 1
+            fi
+          done
+
+      - name: Sanity check README title
+        shell: bash
+        run: |
+          set -euo pipefail
+          grep -qE '^# ' README.md
